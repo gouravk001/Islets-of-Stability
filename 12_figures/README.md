@@ -2,11 +2,10 @@
 
 The files in `figures/` are the figures as printed in the article (Figure_1 … Figure_8), in the Supplementary
 Information (Figure_S1 … Figure_S6) and the graphical abstract, as vector PDF (the files used in the article) and as
-PNG at 300 dpi (rasterized from the PDF). They are drawn by `p6_figures.py` at the final sizes of the journal's
-artwork guidelines (Nonlinear Dynamics, a large-sized Springer journal): 174 mm (6.85 in) for figures spanning both
-columns and 84 mm (3.31 in) for Fig. 5 (one column); the SI figures are 6.54 in wide, the text width of the SI. The
-article template (Springer Nature `sn-jnl`, option `iicol`) prints Figs. 1–8 slightly smaller, at its own text and
-column widths (scale 0.920 and 0.905). All text is 9 pt in Liberation Sans (metrically identical to Arial); sub- and
+PNG at 300 dpi (rasterized from the PDF). They are drawn by `p6_figures.py` 174 mm (6.85 in) wide, and Fig. 5
+84 mm (3.31 in); the SI figures are 6.54 in wide, the text width of the SI. The article (Elsevier `cas-sc`,
+single-column layout with a text width of 164.6 mm) prints Figs. 1–4 and 6–8 at scale 0.946 and Fig. 5 at its drawn
+width. All text is 9 pt in Liberation Sans (metrically identical to Arial); sub- and
 superscripts inside formulas are 6.3 pt. The images inside Figs. 1 and 6 are at 600 dpi.
 
 How the figures are drawn:
