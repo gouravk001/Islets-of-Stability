@@ -1,0 +1,2162 @@
+{
+ "tolerance": 1e-06,
+ "lines": [
+  "Ia: theta = 0, pi",
+  "Ib: p = 2 theta",
+  "SIa: 2p = -K sin theta",
+  "SIb: p = 0"
+ ],
+ "algebra": {
+  "Ia": {
+   "involution_err": 3.006483950684924e-13,
+   "reversing_err": 1.277271621802356e-10
+  },
+  "Ib": {
+   "involution_err": 8.881784197001252e-16,
+   "reversing_err": 3.410605131648481e-13
+  },
+  "SIa": {
+   "involution_err": 2.042810365310288e-13,
+   "reversing_err": 8.767386816543876e-11
+  },
+  "SIb": {
+   "involution_err": 8.881784197001252e-16,
+   "reversing_err": 3.481659405224491e-13
+  },
+  "S commutes with M": {
+   "err": 3.055333763768431e-13
+  },
+  "fixed-set check (max |R x - x| on the stated lines)": {
+   "Ia": 1.199040866595169e-14,
+   "Ib": 0.0,
+   "SIa": 1.0658141036401503e-14,
+   "SIb": 4.440892098500626e-16
+  }
+ },
+ "census": {
+  "all": {
+   "n": 84,
+   "asymmetric": 0,
+   "on_scanned_lines": 36,
+   "on Ia: theta = 0, pi": 17,
+   "on Ib: p = 2 theta": 36,
+   "on SIa: 2p = -K sin theta": 62,
+   "on SIb: p = 0": 36,
+   "off the scanned lines": 48,
+   "off the scanned lines, on Ia lines": 9,
+   "off the scanned lines and off Ia/Ib lines (census 'asymmetric')": 39,
+   "census 'asymmetric', on SIa or SIb lines": 39,
+   "largest residual of a hit": 5.8477667153056245e-12,
+   "smallest residual of a miss": 0.00825989530464355
+  },
+  "by_family": {
+   "accelerator (period 1)": {
+    "n": 7,
+    "asymmetric": 0,
+    "on_scanned_lines": 0,
+    "on Ia: theta = 0, pi": 0,
+    "on Ib: p = 2 theta": 0,
+    "on SIa: 2p = -K sin theta": 7,
+    "on SIb: p = 0": 7,
+    "off the scanned lines": 7,
+    "off the scanned lines, on Ia lines": 0,
+    "off the scanned lines and off Ia/Ib lines (census 'asymmetric')": 7,
+    "census 'asymmetric', on SIa or SIb lines": 7,
+    "largest residual of a hit": 1.3677947663381929e-12,
+    "smallest residual of a miss": 1.0917947938588686
+   },
+   "accelerator doubled (period 2)": {
+    "n": 7,
+    "asymmetric": 0,
+    "on_scanned_lines": 0,
+    "on Ia: theta = 0, pi": 0,
+    "on Ib: p = 2 theta": 0,
+    "on SIa: 2p = -K sin theta": 7,
+    "on SIb: p = 0": 0,
+    "off the scanned lines": 7,
+    "off the scanned lines, on Ia lines": 0,
+    "off the scanned lines and off Ia/Ib lines (census 'asymmetric')": 7,
+    "census 'asymmetric', on SIa or SIb lines": 7,
+    "largest residual of a hit": 3.076650045841234e-12,
+    "smallest residual of a miss": 0.010710810680336635
+   },
+   "other": {
+    "n": 57,
+    "asymmetric": 0,
+    "on_scanned_lines": 23,
+    "on Ia: theta = 0, pi": 16,
+    "on Ib: p = 2 theta": 23,
+    "on SIa: 2p = -K sin theta": 41,
+    "on SIb: p = 0": 22,
+    "off the scanned lines": 34,
+    "off the scanned lines, on Ia lines": 9,
+    "off the scanned lines and off Ia/Ib lines (census 'asymmetric')": 25,
+    "census 'asymmetric', on SIa or SIb lines": 25,
+    "largest residual of a hit": 5.8477667153056245e-12,
+    "smallest residual of a miss": 0.00825989530464355
+   },
+   "type I (period 4)": {
+    "n": 7,
+    "asymmetric": 0,
+    "on_scanned_lines": 7,
+    "on Ia: theta = 0, pi": 1,
+    "on Ib: p = 2 theta": 7,
+    "on SIa: 2p = -K sin theta": 1,
+    "on SIb: p = 0": 7,
+    "off the scanned lines": 0,
+    "off the scanned lines, on Ia lines": 0,
+    "off the scanned lines and off Ia/Ib lines (census 'asymmetric')": 0,
+    "census 'asymmetric', on SIa or SIb lines": 0,
+    "largest residual of a hit": 7.105427357601002e-15,
+    "smallest residual of a miss": 1.3701855459294556
+   },
+   "type II (period 2)": {
+    "n": 6,
+    "asymmetric": 0,
+    "on_scanned_lines": 6,
+    "on Ia: theta = 0, pi": 0,
+    "on Ib: p = 2 theta": 6,
+    "on SIa: 2p = -K sin theta": 6,
+    "on SIb: p = 0": 0,
+    "off the scanned lines": 0,
+    "off the scanned lines, on Ia lines": 0,
+    "off the scanned lines and off Ia/Ib lines (census 'asymmetric')": 0,
+    "census 'asymmetric', on SIa or SIb lines": 0,
+    "largest residual of a hit": 7.549516567451064e-15,
+    "smallest residual of a miss": 1.2750027145262826
+   }
+  },
+  "by_period": {
+   "1": {
+    "n": 7,
+    "asymmetric": 0,
+    "on_scanned_lines": 0,
+    "on Ia: theta = 0, pi": 0,
+    "on Ib: p = 2 theta": 0,
+    "on SIa: 2p = -K sin theta": 7,
+    "on SIb: p = 0": 7,
+    "off the scanned lines": 7,
+    "off the scanned lines, on Ia lines": 0,
+    "off the scanned lines and off Ia/Ib lines (census 'asymmetric')": 7,
+    "census 'asymmetric', on SIa or SIb lines": 7,
+    "largest residual of a hit": 1.3677947663381929e-12,
+    "smallest residual of a miss": 1.0917947938588686
+   },
+   "2": {
+    "n": 13,
+    "asymmetric": 0,
+    "on_scanned_lines": 6,
+    "on Ia: theta = 0, pi": 0,
+    "on Ib: p = 2 theta": 6,
+    "on SIa: 2p = -K sin theta": 13,
+    "on SIb: p = 0": 0,
+    "off the scanned lines": 7,
+    "off the scanned lines, on Ia lines": 0,
+    "off the scanned lines and off Ia/Ib lines (census 'asymmetric')": 7,
+    "census 'asymmetric', on SIa or SIb lines": 7,
+    "largest residual of a hit": 3.076650045841234e-12,
+    "smallest residual of a miss": 0.010710810680336635
+   },
+   "3": {
+    "n": 18,
+    "asymmetric": 0,
+    "on_scanned_lines": 6,
+    "on Ia: theta = 0, pi": 6,
+    "on Ib: p = 2 theta": 6,
+    "on SIa: 2p = -K sin theta": 12,
+    "on SIb: p = 0": 12,
+    "off the scanned lines": 12,
+    "off the scanned lines, on Ia lines": 0,
+    "off the scanned lines and off Ia/Ib lines (census 'asymmetric')": 12,
+    "census 'asymmetric', on SIa or SIb lines": 12,
+    "largest residual of a hit": 5.8477667153056245e-12,
+    "smallest residual of a miss": 0.2024282098537178
+   },
+   "4": {
+    "n": 17,
+    "asymmetric": 0,
+    "on_scanned_lines": 7,
+    "on Ia: theta = 0, pi": 1,
+    "on Ib: p = 2 theta": 7,
+    "on SIa: 2p = -K sin theta": 11,
+    "on SIb: p = 0": 7,
+    "off the scanned lines": 10,
+    "off the scanned lines, on Ia lines": 0,
+    "off the scanned lines and off Ia/Ib lines (census 'asymmetric')": 10,
+    "census 'asymmetric', on SIa or SIb lines": 10,
+    "largest residual of a hit": 1.1191048088221578e-13,
+    "smallest residual of a miss": 0.03459021860643574
+   },
+   "5": {
+    "n": 3,
+    "asymmetric": 0,
+    "on_scanned_lines": 0,
+    "on Ia: theta = 0, pi": 0,
+    "on Ib: p = 2 theta": 0,
+    "on SIa: 2p = -K sin theta": 3,
+    "on SIb: p = 0": 3,
+    "off the scanned lines": 3,
+    "off the scanned lines, on Ia lines": 0,
+    "off the scanned lines and off Ia/Ib lines (census 'asymmetric')": 3,
+    "census 'asymmetric', on SIa or SIb lines": 3,
+    "largest residual of a hit": 6.039613253960852e-14,
+    "smallest residual of a miss": 0.8214213195206903
+   },
+   "6": {
+    "n": 17,
+    "asymmetric": 0,
+    "on_scanned_lines": 12,
+    "on Ia: theta = 0, pi": 5,
+    "on Ib: p = 2 theta": 12,
+    "on SIa: 2p = -K sin theta": 12,
+    "on SIb: p = 0": 5,
+    "off the scanned lines": 5,
+    "off the scanned lines, on Ia lines": 5,
+    "off the scanned lines and off Ia/Ib lines (census 'asymmetric')": 0,
+    "census 'asymmetric', on SIa or SIb lines": 0,
+    "largest residual of a hit": 9.272582701669307e-13,
+    "smallest residual of a miss": 0.2206781711646819
+   },
+   "8": {
+    "n": 5,
+    "asymmetric": 0,
+    "on_scanned_lines": 1,
+    "on Ia: theta = 0, pi": 4,
+    "on Ib: p = 2 theta": 1,
+    "on SIa: 2p = -K sin theta": 3,
+    "on SIb: p = 0": 0,
+    "off the scanned lines": 4,
+    "off the scanned lines, on Ia lines": 4,
+    "off the scanned lines and off Ia/Ib lines (census 'asymmetric')": 0,
+    "census 'asymmetric', on SIa or SIb lines": 0,
+    "largest residual of a hit": 1.0302869668521453e-13,
+    "smallest residual of a miss": 0.00825989530464355
+   },
+   "9": {
+    "n": 1,
+    "asymmetric": 0,
+    "on_scanned_lines": 1,
+    "on Ia: theta = 0, pi": 1,
+    "on Ib: p = 2 theta": 1,
+    "on SIa: 2p = -K sin theta": 0,
+    "on SIb: p = 0": 0,
+    "off the scanned lines": 0,
+    "off the scanned lines, on Ia lines": 0,
+    "off the scanned lines and off Ia/Ib lines (census 'asymmetric')": 0,
+    "census 'asymmetric', on SIa or SIb lines": 0,
+    "largest residual of a hit": 6.039613253960852e-14,
+    "smallest residual of a miss": 1.655087275572856
+   },
+   "10": {
+    "n": 1,
+    "asymmetric": 0,
+    "on_scanned_lines": 1,
+    "on Ia: theta = 0, pi": 0,
+    "on Ib: p = 2 theta": 1,
+    "on SIa: 2p = -K sin theta": 1,
+    "on SIb: p = 0": 0,
+    "off the scanned lines": 0,
+    "off the scanned lines, on Ia lines": 0,
+    "off the scanned lines and off Ia/Ib lines (census 'asymmetric')": 0,
+    "census 'asymmetric', on SIa or SIb lines": 0,
+    "largest residual of a hit": 7.105427357601002e-15,
+    "smallest residual of a miss": 1.2308297617697468
+   },
+   "12": {
+    "n": 2,
+    "asymmetric": 0,
+    "on_scanned_lines": 2,
+    "on Ia: theta = 0, pi": 0,
+    "on Ib: p = 2 theta": 2,
+    "on SIa: 2p = -K sin theta": 0,
+    "on SIb: p = 0": 2,
+    "off the scanned lines": 0,
+    "off the scanned lines, on Ia lines": 0,
+    "off the scanned lines and off Ia/Ib lines (census 'asymmetric')": 0,
+    "census 'asymmetric', on SIa or SIb lines": 0,
+    "largest residual of a hit": 1.0658141036401503e-14,
+    "smallest residual of a miss": 1.0718494711671092
+   }
+  }
+ },
+ "continued_to_100": {
+  "n": 16,
+  "asymmetric": 0,
+  "on_scanned_lines": 16,
+  "on Ia: theta = 0, pi": 0,
+  "on Ib: p = 2 theta": 16,
+  "on SIa: 2p = -K sin theta": 8,
+  "on SIb: p = 0": 8,
+  "off the scanned lines": 0,
+  "off the scanned lines, on Ia lines": 0,
+  "off the scanned lines and off Ia/Ib lines (census 'asymmetric')": 0,
+  "census 'asymmetric', on SIa or SIb lines": 0,
+  "largest residual of a hit": 2.9118929489868606e-12,
+  "smallest residual of a miss": 1.4562691593142851
+ },
+ "continued_to_500": {
+  "n": 144,
+  "asymmetric": 0,
+  "on_scanned_lines": 144,
+  "on Ia: theta = 0, pi": 0,
+  "on Ib: p = 2 theta": 144,
+  "on SIa: 2p = -K sin theta": 72,
+  "on SIb: p = 0": 72,
+  "off the scanned lines": 0,
+  "off the scanned lines, on Ia lines": 0,
+  "off the scanned lines and off Ia/Ib lines (census 'asymmetric')": 0,
+  "census 'asymmetric', on SIa or SIb lines": 0,
+  "largest residual of a hit": 2.9118929489868606e-12,
+  "smallest residual of a miss": 1.4562691593142851
+ },
+ "islets": [
+  {
+   "q": 1,
+   "Ki": 6.28318530750248,
+   "Kf": 7.448383556366096,
+   "family": "accelerator (period 1)",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.0917947938588686,
+    "Ib: p = 2 theta": 2.183589587717737,
+    "SIa: 2p = -K sin theta": 3.552713678800501e-15,
+    "SIb: p = 0": 0.0
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 3,
+   "Ki": 7.221364982604861,
+   "Kf": 7.589999999046329,
+   "family": "other",
+   "n_chains": 5,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 0.0,
+    "Ib: p = 2 theta": 0.0,
+    "SIa: 2p = -K sin theta": 1.676126591627579,
+    "SIb: p = 0": 1.6761265916276251
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": true,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": false,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 5,
+   "Ki": 7.250406210899303,
+   "Kf": 7.401740016937256,
+   "family": "other",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 0.8214213195206903,
+    "Ib: p = 2 theta": 1.8758855381243684,
+    "SIa: 2p = -K sin theta": 1.9539925233402755e-14,
+    "SIb: p = 0": 0.0
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 8,
+   "Ki": 7.363606760978698,
+   "Kf": 7.370793524742127,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.0302869668521453e-13,
+    "Ib: p = 2 theta": 1.3254343794580281,
+    "SIa: 2p = -K sin theta": 6.394884621840902e-14,
+    "SIb: p = 0": 0.4593551014934931
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": true,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 8,
+   "Ki": 7.380821694374081,
+   "Kf": 7.41251413440705,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 6.217248937900877e-15,
+    "Ib: p = 2 theta": 1.278677331714558,
+    "SIa: 2p = -K sin theta": 5.684341886080802e-14,
+    "SIb: p = 0": 0.48493412652452683
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": true,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 2,
+   "Ki": 7.448383422851562,
+   "Kf": 7.713406887054531,
+   "family": "accelerator doubled (period 2)",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 0.9807876012279593,
+    "Ib: p = 2 theta": 2.007931909770317,
+    "SIa: 2p = -K sin theta": 3.076650045841234e-12,
+    "SIb: p = 0": 0.04635670731673702
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 9,
+   "Ki": 7.536304603576659,
+   "Kf": 7.558261122703559,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 3.552713678800501e-15,
+    "Ib: p = 2 theta": 6.039613253960852e-14,
+    "SIa: 2p = -K sin theta": 1.655087275572856,
+    "SIb: p = 0": 1.6594661426826436
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": true,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": false,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 4,
+   "Ki": 7.713406873703001,
+   "Kf": 7.7448581581115805,
+   "family": "other",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 0.7240458689479574,
+    "Ib: p = 2 theta": 2.000560316511372,
+    "SIa: 2p = -K sin theta": 1.1191048088221578e-13,
+    "SIb: p = 0": 0.5524685786087815
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 4,
+   "Ki": 7.769274009704589,
+   "Kf": 7.777627350807191,
+   "family": "other",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 0.4875415191160464,
+    "Ib: p = 2 theta": 0.8448656842774227,
+    "SIa: 2p = -K sin theta": 4.618527782440651e-14,
+    "SIb: p = 0": 0.5528725510977779
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 6,
+   "Ki": 7.78970576763153,
+   "Kf": 7.797503905296328,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 0.0,
+    "Ib: p = 2 theta": 1.4333783253607564,
+    "SIa: 2p = -K sin theta": 1.4333783253607528,
+    "SIb: p = 0": 8.881784197001252e-16
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": true,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": false,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 6,
+   "Ki": 8.051935366630563,
+   "Kf": 8.184624999046314,
+   "family": "other",
+   "n_chains": 3,
+   "census_symmetric": true,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 3.552713678800501e-15,
+    "Ib: p = 2 theta": 1.1053768643075719,
+    "SIa: 2p = -K sin theta": 1.1053768643075514,
+    "SIb: p = 0": 0.0
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": true,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": false,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 6,
+   "Ki": 8.052000000953694,
+   "Kf": 8.1389999990463,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 0.0,
+    "Ib: p = 2 theta": 1.1720071071329485,
+    "SIa: 2p = -K sin theta": 1.1720071071329556,
+    "SIb: p = 0": 4.3520742565306136e-14
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": true,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": false,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 3,
+   "Ki": 8.2722870759964,
+   "Kf": 8.280241532325745,
+   "family": "other",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 0.4864765729940572,
+    "Ib: p = 2 theta": 0.9625553848471871,
+    "SIa: 2p = -K sin theta": 4.440892098500626e-16,
+    "SIb: p = 0": 0.0
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 3,
+   "Ki": 8.430088286399869,
+   "Kf": 8.502991661071766,
+   "family": "other",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 0.3753592350783732,
+    "Ib: p = 2 theta": 0.8036942618794676,
+    "SIa: 2p = -K sin theta": 3.552713678800501e-15,
+    "SIb: p = 0": 5.329070518200751e-15
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 6,
+   "Ki": 8.479010066986083,
+   "Kf": 8.486726576805113,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.158954974025324,
+    "Ib: p = 2 theta": 3.552713678800501e-15,
+    "SIa: 2p = -K sin theta": 3.552713678800501e-15,
+    "SIb: p = 0": 0.7438809677675735
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 8,
+   "Ki": 8.58899336719513,
+   "Kf": 8.594999999046324,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.0658141036401503e-14,
+    "Ib: p = 2 theta": 1.2734461116892568,
+    "SIa: 2p = -K sin theta": 2.842170943040401e-14,
+    "SIb: p = 0": 0.6564067332048573
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": true,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 8,
+   "Ki": 8.589610421180728,
+   "Kf": 8.600124999046326,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.0658141036401503e-14,
+    "Ib: p = 2 theta": 1.3319585855648164,
+    "SIa: 2p = -K sin theta": 0.00825989530464355,
+    "SIb: p = 0": 0.7407329871754946
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": true,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": false,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 6,
+   "Ki": 8.625586348533638,
+   "Kf": 8.685707270622231,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.0569525245731946,
+    "Ib: p = 2 theta": 3.552713678800501e-15,
+    "SIa: 2p = -K sin theta": 6.217248937900877e-15,
+    "SIb: p = 0": 0.6205294936989985
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 6,
+   "Ki": 8.626000000953692,
+   "Kf": 8.679999999046316,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.0502017254990683,
+    "Ib: p = 2 theta": 1.7763568394002505e-14,
+    "SIa: 2p = -K sin theta": 7.105427357601002e-15,
+    "SIb: p = 0": 0.6147844508939819
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 4,
+   "Ki": 9.02897195053101,
+   "Kf": 9.056365840911855,
+   "family": "other",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 0.3872169225395936,
+    "Ib: p = 2 theta": 0.9323762482710656,
+    "SIa: 2p = -K sin theta": 1.0658141036401503e-14,
+    "SIb: p = 0": 0.7662756561027138
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 4,
+   "Ki": 9.206677698135378,
+   "Kf": 9.865028494834899,
+   "family": "type I (period 4)",
+   "n_chains": 8,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 3.552713678800501e-15,
+    "Ib: p = 2 theta": 0.0,
+    "SIa: 2p = -K sin theta": 3.552713678800501e-15,
+    "SIb: p = 0": 0.0
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": true,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 8,
+   "Ki": 9.322315266609195,
+   "Kf": 9.535657115936166,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.0935541910446176,
+    "Ib: p = 2 theta": 3.552713678800501e-15,
+    "SIa: 2p = -K sin theta": 2.2796768011874917,
+    "SIb: p = 0": 0.09747047066335313
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": false,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 12,
+   "Ki": 9.362957760810856,
+   "Kf": 9.374999999046324,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.4478695890213817,
+    "Ib: p = 2 theta": 0.0,
+    "SIa: 2p = -K sin theta": 2.9526217682924703,
+    "SIb: p = 0": 8.881784197001252e-16
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": false,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 12,
+   "Ki": 9.371921219825749,
+   "Kf": 9.386138599395752,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.0718494711671092,
+    "Ib: p = 2 theta": 1.0658141036401503e-14,
+    "SIa: 2p = -K sin theta": 2.2730763233059683,
+    "SIb: p = 0": 5.329070518200751e-15
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": false,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 6,
+   "Ki": 10.277077072143573,
+   "Kf": 10.367031249046311,
+   "family": "other",
+   "n_chains": 3,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 0.41450985043646593,
+    "Ib: p = 2 theta": 3.552713678800501e-15,
+    "SIa: 2p = -K sin theta": 0.0,
+    "SIb: p = 0": 1.0421815880476881
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 3,
+   "Ki": 10.713452810287592,
+   "Kf": 10.923999999046325,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 0.2024282098537178,
+    "Ib: p = 2 theta": 1.6390111504402913,
+    "SIa: 2p = -K sin theta": 6.217248937900877e-15,
+    "SIb: p = 0": 7.105427357601002e-15
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 3,
+   "Ki": 10.721549541473392,
+   "Kf": 10.762995035171507,
+   "family": "other",
+   "n_chains": 3,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 0.0,
+    "Ib: p = 2 theta": 1.4654943925052066e-14,
+    "SIa: 2p = -K sin theta": 1.460562721373723,
+    "SIb: p = 0": 1.4605627213737158
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": true,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": false,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 6,
+   "Ki": 11.058114723205577,
+   "Kf": 11.1028862133026,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 0.3310705660478952,
+    "Ib: p = 2 theta": 9.272582701669307e-13,
+    "SIa: 2p = -K sin theta": 8.171241461241152e-14,
+    "SIb: p = 0": 1.800808263990218
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 6,
+   "Ki": 11.107500000953687,
+   "Kf": 11.134532735824585,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 0.0,
+    "Ib: p = 2 theta": 1.8414027189585518,
+    "SIa: 2p = -K sin theta": 1.8414027189585553,
+    "SIb: p = 0": 5.329070518200751e-15
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": true,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": false,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 3,
+   "Ki": 11.203607194900616,
+   "Kf": 11.395999999046325,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 0.2760804015794278,
+    "Ib: p = 2 theta": 2.1045413988877613,
+    "SIa: 2p = -K sin theta": 2.1316282072803006e-14,
+    "SIb: p = 0": 1.7763568394002505e-15
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 2,
+   "Ki": 11.886775483131414,
+   "Kf": 12.724530262947004,
+   "family": "type II (period 2)",
+   "n_chains": 3,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.2750027145262826,
+    "Ib: p = 2 theta": 0.0,
+    "SIa: 2p = -K sin theta": 0.0,
+    "SIb: p = 0": 2.5500054290525647
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 10,
+   "Ki": 11.974407227516192,
+   "Kf": 12.024249999046319,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.2308297617697468,
+    "Ib: p = 2 theta": 0.0,
+    "SIa: 2p = -K sin theta": 7.105427357601002e-15,
+    "SIb: p = 0": 2.4616595235394936
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 4,
+   "Ki": 12.067221973419196,
+   "Kf": 12.10445451545714,
+   "family": "other",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.2700559575241908,
+    "Ib: p = 2 theta": 0.08720472809195456,
+    "SIa: 2p = -K sin theta": 2.4868995751603507e-14,
+    "SIb: p = 0": 2.6273166431403414
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 6,
+   "Ki": 12.238806477546696,
+   "Kf": 12.281098046302779,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.3638158005049767,
+    "Ib: p = 2 theta": 1.7763568394002505e-15,
+    "SIa: 2p = -K sin theta": 7.105427357601002e-15,
+    "SIb: p = 0": 2.727631601009957
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 1,
+   "Ki": 12.566370615005493,
+   "Kf": 13.18763323783841,
+   "family": "accelerator (period 1)",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.5242428592286492,
+    "Ib: p = 2 theta": 3.0484857184572993,
+    "SIa: 2p = -K sin theta": 3.552713678800501e-15,
+    "SIb: p = 0": 0.0
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 5,
+   "Ki": 12.64213150882723,
+   "Kf": 12.687316647529599,
+   "family": "other",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.308204761232588,
+    "Ib: p = 2 theta": 2.7769269069597726,
+    "SIa: 2p = -K sin theta": 3.197442310920451e-14,
+    "SIb: p = 0": 0.0
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 4,
+   "Ki": 12.724529786109933,
+   "Kf": 12.75961323070525,
+   "family": "other",
+   "n_chains": 4,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.2789862776743526,
+    "Ib: p = 2 theta": 0.29595630469178325,
+    "SIa: 2p = -K sin theta": 8.881784197001252e-16,
+    "SIb: p = 0": 0.08491623978058271
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 3,
+   "Ki": 12.88139613628388,
+   "Kf": 12.920814371108992,
+   "family": "other",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.2197692924689854,
+    "Ib: p = 2 theta": 2.6707396720210665,
+    "SIa: 2p = -K sin theta": 3.552713678800501e-15,
+    "SIb: p = 0": 0.0
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 2,
+   "Ki": 13.187633177757286,
+   "Kf": 13.338482840537967,
+   "family": "accelerator doubled (period 2)",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.1806681890764708,
+    "Ib: p = 2 theta": 2.5253281826139915,
+    "SIa: 2p = -K sin theta": 0.0,
+    "SIb: p = 0": 0.03910646093131831
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 3,
+   "Ki": 13.957918937683107,
+   "Kf": 13.976675208091734,
+   "family": "other",
+   "n_chains": 2,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 0.0,
+    "Ib: p = 2 theta": 1.4210854715202004e-14,
+    "SIa: 2p = -K sin theta": 1.6365956380998057,
+    "SIb: p = 0": 1.6365956380998066
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": true,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": false,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 6,
+   "Ki": 14.244465177536012,
+   "Kf": 14.268632843971243,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.0658141036401503e-14,
+    "Ib: p = 2 theta": 1.3559205455040164,
+    "SIa: 2p = -K sin theta": 1.3559205455040164,
+    "SIb: p = 0": 2.824407374646398e-13
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": true,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": false,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 3,
+   "Ki": 14.463389721870426,
+   "Kf": 14.4852029132843,
+   "family": "other",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 0.2188737909332623,
+    "Ib: p = 2 theta": 1.1342766615555213,
+    "SIa: 2p = -K sin theta": 3.552713678800501e-15,
+    "SIb: p = 0": 4.085620730620576e-14
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 6,
+   "Ki": 15.093192776680002,
+   "Kf": 15.119546725273127,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.1176657617742087,
+    "Ib: p = 2 theta": 0.0,
+    "SIa: 2p = -K sin theta": 0.0,
+    "SIb: p = 0": 0.5093716803558017
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 4,
+   "Ki": 15.57941153526306,
+   "Kf": 15.710825748443554,
+   "family": "type I (period 4)",
+   "n_chains": 4,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.3701855459294556,
+    "Ib: p = 2 theta": 0.0,
+    "SIa: 2p = -K sin theta": 2.740371091858915,
+    "SIb: p = 0": 1.7763568394002505e-15
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": false,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 3,
+   "Ki": 16.25559971809368,
+   "Kf": 16.413682449340822,
+   "family": "other",
+   "n_chains": 3,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 0.958294699787519,
+    "Ib: p = 2 theta": 0.7889682520855654,
+    "SIa: 2p = -K sin theta": 3.517186542012496e-13,
+    "SIb: p = 0": 3.730349362740526e-13
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 6,
+   "Ki": 16.89280077743528,
+   "Kf": 16.91017775630951,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 0.2206781711646819,
+    "Ib: p = 2 theta": 2.5934809855243657e-13,
+    "SIa: 2p = -K sin theta": 3.161915174132446e-13,
+    "SIb: p = 0": 1.2908658804870576
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 3,
+   "Ki": 17.117661689758283,
+   "Kf": 17.132765685081484,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.7763568394002505e-15,
+    "Ib: p = 2 theta": 1.9539925233402755e-14,
+    "SIa: 2p = -K sin theta": 1.5110068255919238,
+    "SIb: p = 0": 1.5110068255919256
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": true,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": false,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 6,
+   "Ki": 17.75772626399992,
+   "Kf": 17.776129789352424,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 0.6378831502274451,
+    "Ib: p = 2 theta": 2.1316282072803006e-14,
+    "SIa: 2p = -K sin theta": 1.2434497875801753e-14,
+    "SIb: p = 0": 2.149390980132054
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 2,
+   "Ki": 18.413355395316472,
+   "Kf": 18.955362260818593,
+   "family": "type II (period 2)",
+   "n_chains": 4,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.4232945397564265,
+    "Ib: p = 2 theta": 7.549516567451064e-15,
+    "SIa: 2p = -K sin theta": 0.0,
+    "SIb: p = 0": 2.8465890795130093
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 4,
+   "Ki": 18.52514221572874,
+   "Kf": 18.548936176300057,
+   "family": "other",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.3608091945725924,
+    "Ib: p = 2 theta": 0.06156774841059942,
+    "SIa: 2p = -K sin theta": 2.4868995751603507e-14,
+    "SIb: p = 0": 2.7831861375557736
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 6,
+   "Ki": 18.634695597648605,
+   "Kf": 18.66399999904634,
+   "family": "other",
+   "n_chains": 2,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.4227814047485907,
+    "Ib: p = 2 theta": 0.0,
+    "SIa: 2p = -K sin theta": 3.552713678800501e-15,
+    "SIb: p = 0": 2.8455628094971814
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 1,
+   "Ki": 18.849555921554554,
+   "Kf": 19.2692957429891,
+   "family": "accelerator (period 1)",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.5375151050974951,
+    "Ib: p = 2 theta": 3.075030210194991,
+    "SIa: 2p = -K sin theta": 1.7763568394002505e-15,
+    "SIb: p = 0": 0.0
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 4,
+   "Ki": 18.9553620700836,
+   "Kf": 18.97857253360749,
+   "family": "other",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.3657967147141505,
+    "Ib: p = 2 theta": 2.869977203022959,
+    "SIa: 2p = -K sin theta": 1.0658141036401503e-14,
+    "SIb: p = 0": 0.06001543118228447
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 3,
+   "Ki": 19.0607771577835,
+   "Kf": 19.087188608169576,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.3285866765228924,
+    "Ib: p = 2 theta": 2.82527449019506,
+    "SIa: 2p = -K sin theta": 3.907985046680551e-14,
+    "SIb: p = 0": 0.0
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 2,
+   "Ki": 19.269295700073247,
+   "Kf": 19.37281757259381,
+   "family": "accelerator doubled (period 2)",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.3279558821034776,
+    "Ib: p = 2 theta": 2.7233935537651845,
+    "SIa: 2p = -K sin theta": 3.552713678800501e-15,
+    "SIb: p = 0": 0.017350029794158672
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 3,
+   "Ki": 20.29713727640988,
+   "Kf": 20.30623133898956,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.1013412404281553e-13,
+    "Ib: p = 2 theta": 5.8477667153056245e-12,
+    "SIa: 2p = -K sin theta": 1.618664801926169,
+    "SIb: p = 0": 1.6186648019257817
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": true,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": false,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 4,
+   "Ki": 21.89975973975535,
+   "Kf": 21.992171754258624,
+   "family": "type I (period 4)",
+   "n_chains": 4,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.4269064580137893,
+    "Ib: p = 2 theta": 3.552713678800501e-15,
+    "SIa: 2p = -K sin theta": 2.8538129160278984,
+    "SIb: p = 0": 0.0
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": false,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 2,
+   "Ki": 24.809581142674524,
+   "Kf": 25.21219311479174,
+   "family": "type II (period 2)",
+   "n_chains": 3,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.4378832356488154,
+    "Ib: p = 2 theta": 3.1086244689504383e-15,
+    "SIa: 2p = -K sin theta": 0.0,
+    "SIb: p = 0": 2.8757664712976334
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 6,
+   "Ki": 24.97247907389633,
+   "Kf": 24.992665737142932,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.4660822788361432,
+    "Ib: p = 2 theta": 1.0658141036401503e-14,
+    "SIa: 2p = -K sin theta": 1.0658141036401503e-14,
+    "SIb: p = 0": 2.932164557672298
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 1,
+   "Ki": 25.13274122886581,
+   "Kf": 25.44906052594016,
+   "family": "accelerator (period 1)",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.5242428592295831,
+    "Ib: p = 2 theta": 3.0484857184591725,
+    "SIa: 2p = -K sin theta": 1.4210854715202004e-14,
+    "SIb: p = 0": 8.881784197001252e-16
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 5,
+   "Ki": 25.170706809673472,
+   "Kf": 25.193190714104304,
+   "family": "other",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.4384321310188746,
+    "Ib: p = 2 theta": 2.958407845615387,
+    "SIa: 2p = -K sin theta": 6.039613253960852e-14,
+    "SIb: p = 0": 3.197442310920451e-14
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 4,
+   "Ki": 25.21218745159781,
+   "Kf": 25.229553915352028,
+   "family": "other",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.4237922084435128,
+    "Ib: p = 2 theta": 2.9399622168773476,
+    "SIa: 2p = -K sin theta": 8.171241461241152e-14,
+    "SIb: p = 0": 0.042738349558835154
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 3,
+   "Ki": 25.291478631995897,
+   "Kf": 25.311324048701934,
+   "family": "other",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.3861426069503828,
+    "Ib: p = 2 theta": 2.9037072358093106,
+    "SIa: 2p = -K sin theta": 8.881784197001252e-15,
+    "SIb: p = 0": 3.552713678800501e-15
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 2,
+   "Ki": 25.44906046066409,
+   "Kf": 25.52752982692022,
+   "family": "accelerator doubled (period 2)",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.3633973316807468,
+    "Ib: p = 2 theta": 2.826103315568038,
+    "SIa: 2p = -K sin theta": 3.019806626980426e-14,
+    "SIb: p = 0": 0.08177992661436306
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 3,
+   "Ki": 27.788721081217915,
+   "Kf": 27.79923928394297,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.0307318273159005,
+    "Ib: p = 2 theta": 0.4311597082667369,
+    "SIa: 2p = -K sin theta": 5.3290705182007514e-14,
+    "SIb: p = 0": 1.1368683772161603e-13
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 4,
+   "Ki": 28.203390660967127,
+   "Kf": 28.419784671966937,
+   "family": "type I (period 4)",
+   "n_chains": 6,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.4096481366477356,
+    "Ib: p = 2 theta": 1.3322676295501878e-15,
+    "SIa: 2p = -K sin theta": 2.8577377959329873,
+    "SIb: p = 0": 0.0
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": false,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 3,
+   "Ki": 29.75634158034479,
+   "Kf": 29.761113742910407,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 0.0,
+    "Ib: p = 2 theta": 3.907985046680551e-14,
+    "SIa: 2p = -K sin theta": 1.5366302385701793,
+    "SIb: p = 0": 1.536630238570182
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": true,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": false,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 2,
+   "Ki": 31.15882306998195,
+   "Kf": 31.479524140248696,
+   "family": "type II (period 2)",
+   "n_chains": 3,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.4868684467778333,
+    "Ib: p = 2 theta": 8.881784197001252e-16,
+    "SIa: 2p = -K sin theta": 3.552713678800501e-15,
+    "SIb: p = 0": 2.973736893555664
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 4,
+   "Ki": 31.223652962432073,
+   "Kf": 31.237646543568175,
+   "family": "other",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.4518978121659174,
+    "Ib: p = 2 theta": 0.03459021860643574,
+    "SIa: 2p = -K sin theta": 3.552713678800501e-15,
+    "SIb: p = 0": 2.93838584293826
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 1,
+   "Ki": 31.415926536174084,
+   "Kf": 31.669550676992312,
+   "family": "accelerator (period 1)",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.5178574226935129,
+    "Ib: p = 2 theta": 3.035714845387025,
+    "SIa: 2p = -K sin theta": 0.0,
+    "SIb: p = 0": 0.0
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 4,
+   "Ki": 31.47952376498009,
+   "Kf": 31.493395400981584,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.4443888552127753,
+    "Ib: p = 2 theta": 2.9773670523815063,
+    "SIa: 2p = -K sin theta": 3.552713678800501e-15,
+    "SIb: p = 0": 0.03703186517904289
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 3,
+   "Ki": 31.543036269537062,
+   "Kf": 31.558926532461214,
+   "family": "other",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.42269508894125,
+    "Ib: p = 2 theta": 2.951041695216567,
+    "SIa: 2p = -K sin theta": 1.7763568394002505e-14,
+    "SIb: p = 0": 7.105427357601002e-15
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 2,
+   "Ki": 31.669550650463822,
+   "Kf": 31.732640613883287,
+   "family": "accelerator doubled (period 2)",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.4183590656282625,
+    "Ib: p = 2 theta": 2.8883099740466376,
+    "SIa: 2p = -K sin theta": 3.552713678800501e-15,
+    "SIb: p = 0": 0.010710810680336635
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 4,
+   "Ki": 34.49953113520565,
+   "Kf": 34.67359116214268,
+   "family": "type I (period 4)",
+   "n_chains": 8,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.4434322631033547,
+    "Ib: p = 2 theta": 0.0,
+    "SIa: 2p = -K sin theta": 2.9095862004428064,
+    "SIb: p = 0": 0.0
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": false,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 2,
+   "Ki": 37.48549274597158,
+   "Kf": 37.75212621482551,
+   "family": "type II (period 2)",
+   "n_chains": 3,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.491729219629338,
+    "Ib: p = 2 theta": 2.6645352591003757e-15,
+    "SIa: 2p = -K sin theta": 0.0,
+    "SIb: p = 0": 2.9834584392586727
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 6,
+   "Ki": 37.59268303374031,
+   "Kf": 37.6065159569395,
+   "family": "other",
+   "n_chains": 1,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.4978445383290513,
+    "Ib: p = 2 theta": 3.552713678800501e-15,
+    "SIa: 2p = -K sin theta": 3.552713678800501e-15,
+    "SIb: p = 0": 2.995689076658117
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 1,
+   "Ki": 37.69911184342783,
+   "Kf": 37.910724521576306,
+   "family": "accelerator (period 1)",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.5467651871277779,
+    "Ib: p = 2 theta": 3.0935303742555638,
+    "SIa: 2p = -K sin theta": 1.3677947663381929e-12,
+    "SIb: p = 0": 5.329070518200751e-15
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 3,
+   "Ki": 37.80509102892732,
+   "Kf": 37.818339286386475,
+   "family": "other",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.44871635008872,
+    "Ib: p = 2 theta": 2.982689276365779,
+    "SIa: 2p = -K sin theta": 3.197442310920451e-14,
+    "SIb: p = 0": 3.552713678800501e-15
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 2,
+   "Ki": 37.9107244811078,
+   "Kf": 37.96344364309122,
+   "family": "accelerator doubled (period 2)",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.4429046374345695,
+    "Ib: p = 2 theta": 2.9302115387429453,
+    "SIa: 2p = -K sin theta": 1.0658141036401503e-14,
+    "SIb: p = 0": 0.044402263872990844
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 4,
+   "Ki": 40.79166504411023,
+   "Kf": 40.84086198611851,
+   "family": "type I (period 4)",
+   "n_chains": 3,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.4917847646375613,
+    "Ib: p = 2 theta": 3.552713678800501e-15,
+    "SIa: 2p = -K sin theta": 2.9835695292750835,
+    "SIb: p = 0": 0.0
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": false,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 2,
+   "Ki": 43.79951947964233,
+   "Kf": 44.02774650835625,
+   "family": "type II (period 2)",
+   "n_chains": 3,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.4840285581190538,
+    "Ib: p = 2 theta": 3.552713678800501e-15,
+    "SIa: 2p = -K sin theta": 3.552713678800501e-15,
+    "SIb: p = 0": 2.9680571162381106
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 1,
+   "Ki": 43.982297150871986,
+   "Kf": 44.1638139499316,
+   "family": "accelerator (period 1)",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.5353130008529994,
+    "Ib: p = 2 theta": 3.070626001705995,
+    "SIa: 2p = -K sin theta": 3.552713678800501e-15,
+    "SIb: p = 0": 8.881784197001252e-16
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 2,
+   "Ki": 44.16381391005159,
+   "Kf": 44.20907681846922,
+   "family": "accelerator doubled (period 2)",
+   "n_chains": 2,
+   "census_symmetric": false,
+   "on_paper_lines": false,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.4456136917482807,
+    "Ib: p = 2 theta": 2.960271969424662,
+    "SIa: 2p = -K sin theta": 3.552713678800501e-15,
+    "SIb: p = 0": 0.069044585927859
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": false,
+    "SIa: 2p = -K sin theta": true,
+    "SIb: p = 0": false
+   },
+   "symmetric_any": true
+  },
+  {
+   "q": 4,
+   "Ki": 47.081403795473186,
+   "Kf": 47.20869612870107,
+   "family": "type I (period 4)",
+   "n_chains": 4,
+   "census_symmetric": true,
+   "on_paper_lines": true,
+   "min_residual": {
+    "Ia: theta = 0, pi": 1.4934766065795522,
+    "Ib: p = 2 theta": 7.105427357601002e-15,
+    "SIa: 2p = -K sin theta": 2.986953213157829,
+    "SIb: p = 0": 3.552713678800501e-15
+   },
+   "on_line": {
+    "Ia: theta = 0, pi": false,
+    "Ib: p = 2 theta": true,
+    "SIa: 2p = -K sin theta": false,
+    "SIb: p = 0": true
+   },
+   "symmetric_any": true
+  }
+ ]
+}

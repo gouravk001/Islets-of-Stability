@@ -1,0 +1,305 @@
+{
+ "2D type I (period 4)": {
+  "dK_1pct": {
+   "value": -1.012586901897478,
+   "stat": 0.003661492522687939,
+   "settings": 0.00022219685262891975,
+   "sampling": 0.0038495912670837296,
+   "syst": 0.003855998491302287
+  },
+  "maxA": {
+   "value": -2.0142444858162367,
+   "stat": 0.002807775878742928,
+   "settings": 0.0012689451686402897,
+   "sampling": 0.0030306973029414763,
+   "syst": 0.0032856274869607896
+  },
+  "V": {
+   "value": -3.028720416621486,
+   "stat": 0.0054198861961299504,
+   "settings": 0.004901395968490707,
+   "sampling": 0.0004010399555300914,
+   "syst": 0.004917775461107241
+  },
+  "dK_main": {
+   "value": -1.001224113333468,
+   "stat": 0.00022926665278763403,
+   "settings": 0.0,
+   "sampling": 0.0,
+   "syst": 0.0,
+   "note": "central-orbit window (exact)"
+  }
+ },
+ "2D type II (period 2)": {
+  "dK_1pct": {
+   "value": -1.0076500592456983,
+   "stat": 0.011460745864446509,
+   "settings": 0.000407188162068417,
+   "sampling": 0.0005472440928306899,
+   "syst": 0.0006821131111969188
+  },
+  "maxA": {
+   "value": -2.0030524813760713,
+   "stat": 0.0020688942103884818,
+   "settings": 0.0010194000962155947,
+   "sampling": 0.0002609492170311256,
+   "syst": 0.0010522694759582838
+  },
+  "V": {
+   "value": -2.997640587986848,
+   "stat": 0.0017766979681330427,
+   "settings": 4.251700494162236e-05,
+   "sampling": 0.006382858321023921,
+   "syst": 0.006382999924954841
+  }
+ },
+ "2D accelerator (period 1)": {
+  "dK_1pct": {
+   "value": -0.9585408824292594,
+   "stat": 0.00871237711253725,
+   "settings": 2.8099394694391933e-06,
+   "sampling": 5.853750206563646e-06,
+   "syst": 6.493238891551438e-06
+  },
+  "maxA": {
+   "value": -1.9965805998708004,
+   "stat": 0.0006945210502180989,
+   "settings": 0.0009277504429234806,
+   "sampling": 0.0003811195172518378,
+   "syst": 0.0010029820391088708
+  },
+  "V": {
+   "value": -2.954077573690517,
+   "stat": 0.008468062641667277,
+   "settings": 0.003937366623990801,
+   "sampling": 0.008078799550875093,
+   "syst": 0.008987205244954425
+  }
+ },
+ "2D accelerator doubled (period 2)": {
+  "dK_1pct": {
+   "value": -0.992818780645389,
+   "stat": 0.0011896430438567513,
+   "settings": 0.0004873543060704977,
+   "sampling": 0.00018781601536588255,
+   "syst": 0.000522292135948239
+  },
+  "maxA": {
+   "value": -2.109130261130908,
+   "stat": 0.024298568414250744,
+   "settings": 0.0017212939283712814,
+   "sampling": 0.00018136971641480315,
+   "syst": 0.0017308228568747941
+  },
+  "V": {
+   "value": -3.0972465882486517,
+   "stat": 0.025039162392225475,
+   "settings": 0.0016225457883631833,
+   "sampling": 0.000877236986184915,
+   "syst": 0.0018445052359009168
+  }
+ },
+ "4D sync accelerator": {
+  "dK": {
+   "value": -0.9720552214320549,
+   "stat": 0.005645575048775359,
+   "settings": 0.0,
+   "sampling": 0.0,
+   "syst": 0.0,
+   "note": "exact 4D window"
+  },
+  "maxV4": {
+   "value": -4.024066526588221,
+   "stat": 0.0033147452842957055,
+   "settings": 0.0452868873769825,
+   "sampling": 0.0,
+   "syst": 0.0452868873769825
+  },
+  "V5": {
+   "value": -4.953225424067068,
+   "stat": 0.007578504893207079,
+   "settings": 0.001878646320302657,
+   "sampling": 0.017175650427232014,
+   "syst": 0.01727808668791953
+  }
+ },
+ "4D full accelerator": {
+  "maxV4": {
+   "value": -4.028447165816364,
+   "stat": 0.001986572008202153,
+   "settings": 0.01976048519455631,
+   "sampling": 0.0,
+   "syst": 0.01976048519455631,
+   "note": "settings spread from the base re-run, box 2.0 and T = 3e4 at each islet's maximum"
+  },
+  "V5": {
+   "value": -4.95121343729215,
+   "stat": 0.013073548966219956,
+   "settings": null,
+   "sampling": 0.012211353715460227,
+   "syst": 0.012211353715460227,
+   "note": "leak-test settings not varied along the full-islet curves; sampling part only"
+  }
+ },
+ "4D sync type II": {
+  "dK": {
+   "value": -0.9984007594671317,
+   "stat": 0.0002429556817012451,
+   "settings": 0.0,
+   "sampling": 0.0,
+   "syst": 0.0,
+   "note": "exact 4D window"
+  },
+  "maxV4": {
+   "value": -4.006213341355942,
+   "stat": 0.0026035470727195373,
+   "settings": 0.01401220406559922,
+   "sampling": 0.0,
+   "syst": 0.01401220406559922
+  },
+  "V5": {
+   "value": -5.0001028442769195,
+   "stat": 0.0069103377858428456,
+   "settings": 0.011149433846959766,
+   "sampling": 0.021584200340813986,
+   "syst": 0.024293776558207796
+  }
+ },
+ "4D full type II": {
+  "maxV4": {
+   "value": -3.99581892339477,
+   "stat": 0.002200783690808601,
+   "settings": 0.01523350793688838,
+   "sampling": 0.0,
+   "syst": 0.01523350793688838,
+   "note": "settings spread from the base re-run, box 2.0 and T = 3e4 at each islet's maximum"
+  },
+  "V5": {
+   "value": -4.987492434116068,
+   "stat": 0.008812263978173654,
+   "settings": null,
+   "sampling": 0.01670098111031404,
+   "syst": 0.01670098111031404,
+   "note": "leak-test settings not varied along the full-islet curves; sampling part only"
+  }
+ },
+ "4D sync type I": {
+  "dK": {
+   "value": -1.001390878052749,
+   "stat": 0.0002600907894588474,
+   "settings": 0.0,
+   "sampling": 0.0,
+   "syst": 0.0,
+   "note": "exact 4D window"
+  },
+  "maxV4": {
+   "value": -4.0093375488461325,
+   "stat": 0.0033154343131652168,
+   "settings": 0.019789532023707146,
+   "sampling": 0.0,
+   "syst": 0.019789532023707146
+  },
+  "V5": {
+   "value": -5.009383743972545,
+   "stat": 0.0028041996613423596,
+   "settings": 0.00915645834236578,
+   "sampling": 0.0002861767759370082,
+   "syst": 0.009160929348192005
+  }
+ },
+ "4D full type I": {
+  "maxV4": {
+   "value": -4.029147609286662,
+   "stat": 0.007179939535785856,
+   "settings": 0.0031486626720536037,
+   "sampling": 0.0,
+   "syst": 0.0031486626720536037,
+   "note": "settings spread from the base re-run, box 2.0 and T = 3e4 at each islet's maximum"
+  },
+  "V5": {
+   "value": -5.030633412788984,
+   "stat": 0.007191731376925307,
+   "settings": null,
+   "sampling": 0.00951003045953236,
+   "syst": 0.00951003045953236,
+   "note": "leak-test settings not varied along the full-islet curves; sampling part only"
+  }
+ },
+ "2D ext500 type I (period 4)": {
+  "dK_1pct": {
+   "value": -1.004912148661435,
+   "stat": 0.0013770140224428039,
+   "settings": 0.00022219685262891975,
+   "sampling": 0.004474120902477008,
+   "syst": 0.00447963495067398,
+   "n": 31,
+   "note": "settings contribution measured for K_i <= 97"
+  },
+  "maxA": {
+   "value": -2.0045997113090714,
+   "stat": 0.0012195143048562866,
+   "settings": 0.0012689451686402897,
+   "sampling": 0.001643085537240463,
+   "syst": 0.00207604237040199,
+   "n": 31,
+   "note": "settings contribution measured for K_i <= 97"
+  },
+  "V": {
+   "value": -3.0104195644477505,
+   "stat": 0.0023307473618707606,
+   "settings": 0.004901395968490707,
+   "sampling": 0.00029241959024206565,
+   "syst": 0.004910111165411054,
+   "n": 31,
+   "note": "settings contribution measured for K_i <= 97"
+  },
+  "window": {
+   "value": -1.0003291069698927,
+   "stat": 4.973433568831348e-05,
+   "settings": 0.0,
+   "sampling": 0.0,
+   "syst": 0.0,
+   "n": 79,
+   "note": "exact windows, all copies"
+  }
+ },
+ "2D ext500 type II (period 2)": {
+  "dK_1pct": {
+   "value": -0.9944733477315915,
+   "stat": 0.003641852010032392,
+   "settings": 0.000407188162068417,
+   "sampling": 0.000720348453175701,
+   "syst": 0.0008274684847903759,
+   "n": 30,
+   "note": "settings contribution measured for K_i <= 97"
+  },
+  "maxA": {
+   "value": -2.0005055530771654,
+   "stat": 0.0005934865151472411,
+   "settings": 0.0010194000962155947,
+   "sampling": 0.0002901261068113392,
+   "syst": 0.0010598819339991924,
+   "n": 30,
+   "note": "settings contribution measured for K_i <= 97"
+  },
+  "V": {
+   "value": -2.997131978871365,
+   "stat": 0.000541811630097674,
+   "settings": 4.251700494162236e-05,
+   "sampling": 0.002280772788327834,
+   "syst": 0.002281169044083741,
+   "n": 30,
+   "note": "settings contribution measured for K_i <= 97"
+  },
+  "window": {
+   "value": -0.9995735670973357,
+   "stat": 5.506377687283321e-05,
+   "settings": 0.0,
+   "sampling": 0.0,
+   "syst": 0.0,
+   "n": 78,
+   "note": "exact windows, all copies"
+  }
+ },
+ "_definition": "Error budget of every exponent in the paper's Tables 2 (2D) and 3 (4D): statistical error of the fit and two measured\nsystematic contributions,\n  settings : spread (largest minus smallest exponent) over the base leak-test settings and two alternatives\n             (systematics_v2_report.json: 2D 3e4 iterations / 800^2 grid; 4D box 2.0 / T = 3e4),\n  sampling : change of the exponent when every second K sample is dropped (refinement points near the peak kept),\n             an estimate of the discretization error of the trapezoid V = int A dK (or V5 = int V4 dK) and of the\n             interpolated 1%-area length; maxima are not affected (they come from the refined samples).\n             Since 2026-11-29 (Phase 1, RESULTS_REGISTRY.md B7) the 2D maxima get the test used for the 4D maxima:\n             the larger change of the max A exponent when the largest sample is taken on either of the two\n             interleaved half-grids of all samples (refinement points included) -- `half_grid_max`.\nThe systematic uncertainty quoted is the quadrature sum of the two contributions.\n\n    python systematics_budget.py        # -> phase3_results/systematics_budget.json"
+}

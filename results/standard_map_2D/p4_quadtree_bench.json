@@ -1,0 +1,85 @@
+{
+ "script": "Phase1/p4_quadtree_bench.py",
+ "settings": {
+  "min_depth": 7,
+  "max_depth": 9,
+  "max_iter": 1000,
+  "K": [
+   12.75,
+   30.0
+  ]
+ },
+ "runs": [
+  {
+   "K": 12.75,
+   "breadth_first": {
+    "n_eval": 16989,
+    "area": 0.030571436972368464,
+    "regular_points": 172,
+    "time_s": 0.05
+   },
+   "recursive_3label": {
+    "n_evals": 900324,
+    "leaves": 168811,
+    "area": 0.03493878511127829,
+    "time_s": 21.85
+   },
+   "recursive_2label": {
+    "n_evals": 88724,
+    "time_s": 4.1
+   },
+   "ratio_3label": 52.99452586968038,
+   "ratio_2label": 5.222438048148802,
+   "ratio_3label_over_2label": 10.14746855416798,
+   "uniform_depth9": {
+    "points": 263169,
+    "regular_points": 248,
+    "breadth_first_points_regular_on_uniform": true,
+    "regular_points_not_classified_by_breadth_first": 76
+   }
+  },
+  {
+   "K": 30.0,
+   "breadth_first": {
+    "n_eval": 16681,
+    "area": 0.00015059821168654416,
+    "regular_points": 4,
+    "time_s": 0.02
+   },
+   "recursive_3label": {
+    "n_evals": 1003236,
+    "leaves": 188107,
+    "area": 0.0,
+    "time_s": 20.9
+   },
+   "recursive_2label": {
+    "n_evals": 87508,
+    "time_s": 2.01
+   },
+   "ratio_3label": 60.14243750374678,
+   "ratio_2label": 5.245968467118279,
+   "ratio_3label_over_2label": 11.464506102299218,
+   "uniform_depth9": {
+    "points": 263169,
+    "regular_points": 4,
+    "breadth_first_points_regular_on_uniform": true,
+    "regular_points_not_classified_by_breadth_first": 0
+   }
+  }
+ ],
+ "summary": {
+  "ratio_3label": [
+   52.99452586968038,
+   60.14243750374678
+  ],
+  "ratio_2label": [
+   5.222438048148802,
+   5.245968467118279
+  ],
+  "ratio_3label_over_2label": [
+   10.14746855416798,
+   11.464506102299218
+  ]
+ },
+ "earlier_runs": "2026-11-17 scratchpad qt_test.py: breadth-first 16989 / 16681 vs adaptive_refine 900324 / 1003236 (x53.0 / x60.1) at K = 12.75 / 30; 2026-11-27 scratchpad qt_bench.py (recursion replayed on a precomputed grid): x53.1 / x60.2 with 3 labels, x5.2 / x5.2 with 2 labels"
+}

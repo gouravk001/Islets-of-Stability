@@ -1,0 +1,35 @@
+{
+ "1_fast_vs_exact": {
+  "max_abs_diff": 0,
+  "n_cp_diff": 0,
+  "max_diff_over_se": 0.0,
+  "ok": true,
+  "identical_escape_steps": 1.0,
+  "n_survivors_1e3": 659,
+  "n_survivors_end": 440
+ },
+ "2_typeI_assignment": {
+  "n_others": 10,
+  "exact_equals_leak_kernel": true,
+  "fast_vs_leak_kernel": {
+   "max_abs_diff": 0,
+   "n_cp_diff": 0,
+   "max_diff_over_se": 0.0,
+   "ok": true
+  },
+  "counts_1e3_1e5": [
+   1267,
+   594
+  ]
+ },
+ "3_leakage_json": {
+  "max_abs_diff": 2,
+  "n_cp_diff": 16,
+  "max_diff_over_se": 0.034020690871988585,
+  "ok": true,
+  "K": 25.206157401514446,
+  "seed": 1
+ },
+ "4_boxes_equal": true,
+ "PASS": true
+}

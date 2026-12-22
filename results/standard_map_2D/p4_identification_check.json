@@ -1,0 +1,768 @@
+{
+ "script": "Phase1/p4_identification_check.py",
+ "detections": 1157,
+ "non_minimal": 25,
+ "non_minimal_discarded_by_grouping": 25,
+ "non_minimal_orbits_of_census_chains": 20,
+ "non_minimal_chains_missing_from_census_islets": 4,
+ "non_minimal_chains_missing_S_images": 2,
+ "non_minimal_islets_not_in_census": 1,
+ "non_minimal_by_assigned_q": {
+  "3": 2,
+  "4": 3,
+  "6": 4,
+  "8": 4,
+  "9": 1,
+  "12": 11
+ },
+ "non_minimal_rows": [
+  {
+   "K": 7.47,
+   "assigned_q": 12,
+   "minimal_period": 2,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 7.448383422851562,
+    "Kf": 7.713406887054531,
+    "q": 2
+   },
+   "orbit": [
+    2.2212702617519593,
+    0.16929126883972553
+   ],
+   "trace_assigned": -1.9031467543371203,
+   "status": "orbit of a census chain"
+  },
+  {
+   "K": 7.51,
+   "assigned_q": 12,
+   "minimal_period": 2,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 7.448383422851562,
+    "Kf": 7.713406887054531,
+    "q": 2
+   },
+   "orbit": [
+    4.291078216428253,
+    0.28504640869302056
+   ],
+   "trace_assigned": 1.922824920512129,
+   "status": "orbit of a census chain"
+  },
+  {
+   "K": 7.52,
+   "assigned_q": 4,
+   "minimal_period": 2,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 7.448383422851562,
+    "Kf": 7.713406887054531,
+    "q": 2
+   },
+   "orbit": [
+    4.302601904128308,
+    0.30710068597732115
+   ],
+   "trace_assigned": -1.1362043081423403,
+   "status": "orbit of a census chain"
+  },
+  {
+   "K": 8.08,
+   "assigned_q": 12,
+   "minimal_period": 6,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 8.051935366630563,
+    "Kf": 8.184624999046314,
+    "q": 6
+   },
+   "orbit": [
+    3.1415926535897776,
+    5.106834023725105
+   ],
+   "trace_assigned": -0.43262321886498945,
+   "status": "orbit of a census chain"
+  },
+  {
+   "K": 8.16,
+   "assigned_q": 12,
+   "minimal_period": 6,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 8.051935366630563,
+    "Kf": 8.184624999046314,
+    "q": 6
+   },
+   "orbit": [
+    3.119746115918575,
+    1.0616837889652526
+   ],
+   "trace_assigned": 1.4371053649831742,
+   "status": "orbit of a census chain"
+  },
+  {
+   "K": 9.23,
+   "assigned_q": 12,
+   "minimal_period": 4,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 9.206677698135378,
+    "Kf": 9.865028494834899,
+    "q": 4
+   },
+   "orbit": [
+    1.7182981138316495,
+    3.4365962276624242
+   ],
+   "trace_assigned": -1.4087278730919621,
+   "status": "orbit of a census chain"
+  },
+  {
+   "K": 9.44,
+   "assigned_q": 8,
+   "minimal_period": 4,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 9.206677698135378,
+    "Kf": 9.865028494834899,
+    "q": 4
+   },
+   "orbit": [
+    1.9934458366482537,
+    3.986891673296506
+   ],
+   "trace_assigned": 1.4791860713578497,
+   "status": "orbit of a census chain"
+  },
+  {
+   "K": 10.34,
+   "assigned_q": 12,
+   "minimal_period": 6,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 10.277077072143573,
+    "Kf": 10.367031249046311,
+    "q": 6,
+    "n_chains": 3
+   },
+   "orbit": [
+    1.6820313401694742,
+    5.23813384419573
+   ],
+   "trace_assigned": -0.10088340483264346,
+   "window": {
+    "Ki": 10.27707707214359,
+    "Kf": 10.367015624046312
+   },
+   "status": "chain of a census islet, not in the census",
+   "S_image_of_a_census_chain": false
+  },
+  {
+   "K": 10.74,
+   "assigned_q": 9,
+   "minimal_period": 3,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 10.721549541473392,
+    "Kf": 10.762995035171507,
+    "q": 3
+   },
+   "orbit": [
+    4.607536080823126,
+    1.465943427233373
+   ],
+   "trace_assigned": -0.8239464458616403,
+   "status": "orbit of a census chain"
+  },
+  {
+   "K": 12.61,
+   "assigned_q": 8,
+   "minimal_period": 2,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 11.886775483131414,
+    "Kf": 12.724530262947004,
+    "q": 2
+   },
+   "orbit": [
+    1.6540057096454113,
+    3.1415926535897993
+   ],
+   "trace_assigned": -0.5906255333798642,
+   "status": "orbit of a census chain"
+  },
+  {
+   "K": 13.05,
+   "assigned_q": 3,
+   "minimal_period": 1,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 12.566370615005493,
+    "Kf": 13.18763323783841,
+    "q": 1
+   },
+   "orbit": [
+    4.439292234327452,
+    5.4223342587633784e-15
+   ],
+   "trace_assigned": 1.0490687362464626,
+   "status": "orbit of a census chain"
+  },
+  {
+   "K": 13.95,
+   "assigned_q": 12,
+   "minimal_period": 3,
+   "discarded_by_grouping": true,
+   "census_islet": null,
+   "orbit": [
+    4.491415744004688,
+    1.0444295301985758
+   ],
+   "trace_assigned": -0.048184303488532976,
+   "window": {
+    "Ki": 13.94200405788422,
+    "Kf": 13.967343069076529
+   },
+   "status": "islet not in the census"
+  },
+  {
+   "K": 14.47,
+   "assigned_q": 12,
+   "minimal_period": 3,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 14.463389721870426,
+    "Kf": 14.4852029132843,
+    "q": 3
+   },
+   "orbit": [
+    1.7832715806195854,
+    4.704958324123972
+   ],
+   "trace_assigned": -0.2542300670330544,
+   "status": "orbit of a census chain"
+  },
+  {
+   "K": 15.71,
+   "assigned_q": 8,
+   "minimal_period": 4,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 15.57941153526306,
+    "Kf": 15.710825748443554,
+    "q": 4,
+    "n_chains": 4
+   },
+   "orbit": [
+    1.554693632564349,
+    3.1415926535897905
+   ],
+   "trace_assigned": 0.22658603509869968,
+   "window": {
+    "Ki": 15.579411535263134,
+    "Kf": 15.710999999046328
+   },
+   "status": "chain of a census islet, not in the census",
+   "S_image_of_a_census_chain": false
+  },
+  {
+   "K": 18.87,
+   "assigned_q": 8,
+   "minimal_period": 2,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 18.413355395316472,
+    "Kf": 18.955362260818593,
+    "q": 2
+   },
+   "orbit": [
+    1.5242428592295818,
+    3.141592653589793
+   ],
+   "trace_assigned": -1.7599911937014738,
+   "status": "orbit of a census chain"
+  },
+  {
+   "K": 19.03,
+   "assigned_q": 4,
+   "minimal_period": 1,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 18.849555921554554,
+    "Kf": 19.2692957429891,
+    "q": 1
+   },
+   "orbit": [
+    4.574569474916788,
+    4.023256658270766e-13
+   ],
+   "trace_assigned": 0.6325059332807301,
+   "status": "orbit of a census chain"
+  },
+  {
+   "K": 19.04,
+   "assigned_q": 3,
+   "minimal_period": 1,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 18.849555921554554,
+    "Kf": 19.2692957429891,
+    "q": 1
+   },
+   "orbit": [
+    4.570833097084647,
+    2.3699191897476642e-14
+   ],
+   "trace_assigned": 1.7355392629215496,
+   "status": "orbit of a census chain"
+  },
+  {
+   "K": 19.05,
+   "assigned_q": 4,
+   "minimal_period": 1,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 18.849555921554554,
+    "Kf": 19.2692957429891,
+    "q": 1
+   },
+   "orbit": [
+    4.567195985402992,
+    5.828840196856549e-14
+   ],
+   "trace_assigned": 0.039564628862216455,
+   "status": "orbit of a census chain"
+  },
+  {
+   "K": 19.07,
+   "assigned_q": 6,
+   "minimal_period": 3,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 19.0607771577835,
+    "Kf": 19.087188608169576,
+    "q": 3,
+    "n_chains": 1
+   },
+   "orbit": [
+    4.638280467261958,
+    0.16810113714926955
+   ],
+   "trace_assigned": -1.7421653826728765,
+   "window": {
+    "Ki": 19.0607771577835,
+    "Kf": 19.087188608169576
+   },
+   "status": "chain of a census islet, not in the census",
+   "S_image_of_a_census_chain": true
+  },
+  {
+   "K": 27.79,
+   "assigned_q": 12,
+   "minimal_period": 3,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 27.788721081217915,
+    "Kf": 27.79923928394297,
+    "q": 3,
+    "n_chains": 1
+   },
+   "orbit": [
+    1.6797011180058954,
+    3.7905619442797236
+   ],
+   "trace_assigned": -1.8789114029415792,
+   "window": {
+    "Ki": 27.788721081217915,
+    "Kf": 27.79923928394297
+   },
+   "status": "chain of a census islet, not in the census",
+   "S_image_of_a_census_chain": true
+  },
+  {
+   "K": 31.42,
+   "assigned_q": 6,
+   "minimal_period": 2,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 31.15882306998195,
+    "Kf": 31.479524140248696,
+    "q": 2
+   },
+   "orbit": [
+    1.5546936325643446,
+    3.1415926535898016
+   ],
+   "trace_assigned": 0.07268444392877305,
+   "status": "orbit of a census chain"
+  },
+  {
+   "K": 31.67,
+   "assigned_q": 6,
+   "minimal_period": 2,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 31.669550650463822,
+    "Kf": 31.732640613883287,
+    "q": 2
+   },
+   "orbit": [
+    1.7027930719087923,
+    0.01071081068478641
+   ],
+   "trace_assigned": 1.7486977386502858,
+   "status": "orbit of a census chain"
+  },
+  {
+   "K": 31.68,
+   "assigned_q": 6,
+   "minimal_period": 2,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 31.669550650463822,
+    "Kf": 31.732640613883287,
+    "q": 2
+   },
+   "orbit": [
+    4.559951719218181,
+    6.231540160087593
+   ],
+   "trace_assigned": -1.6185558098484418,
+   "status": "orbit of a census chain"
+  },
+  {
+   "K": 34.5,
+   "assigned_q": 12,
+   "minimal_period": 4,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 34.49953113520565,
+    "Kf": 34.67359116214268,
+    "q": 4
+   },
+   "orbit": [
+    1.623586618502943,
+    3.2471732370054363
+   ],
+   "trace_assigned": 0.9445302650684309,
+   "status": "orbit of a census chain"
+  },
+  {
+   "K": 47.09,
+   "assigned_q": 12,
+   "minimal_period": 4,
+   "discarded_by_grouping": true,
+   "census_islet": {
+    "Ki": 47.081403795473186,
+    "Kf": 47.20869612870107,
+    "q": 4
+   },
+   "orbit": [
+    1.632391352126373,
+    2.0338474987785317e-12
+   ],
+   "trace_assigned": 1.5413520512456942,
+   "status": "orbit of a census chain"
+  }
+ ],
+ "missed_islets": [
+  {
+   "K_detected": 13.95,
+   "period": 3,
+   "Ki": 13.94200405788422,
+   "Kf": 13.967343069076529,
+   "dK": 0.025339011192308192,
+   "trace_at_detection": 0.7764831120109275,
+   "orbit_points": [
+    [
+     4.491415744004688,
+     1.0444295301985758
+    ],
+    [
+     4.491415744005774,
+     1.0871303857129533e-12
+    ],
+    [
+     3.4469862138060563,
+     5.238755776979865
+    ]
+   ],
+   "mirror_orbit_points": [
+    [
+     1.7917695631748982,
+     5.2387557769810105
+    ],
+    [
+     1.791769563173812,
+     6.283185307178499
+    ],
+    [
+     2.83619909337353,
+     1.0444295301997215
+    ]
+   ],
+   "min_abs_p_of_orbit_points": 1.0871303857129533e-12,
+   "on_symmetry_line": false,
+   "on_scanned_lines": false,
+   "census_K_values_in_window": [
+    13.95,
+    13.96
+   ],
+   "detection": {
+    "13.95": {
+     "trace": 0.7764831120109275,
+     "regions": [
+      {
+       "point": [
+        4.491415744004688,
+        1.0444295301985758
+       ],
+       "region": 8,
+       "marked_pixels": 3,
+       "seed": [
+        4.473087977474529,
+        1.0246991663076084
+       ],
+       "seed_distance": 0.0269294315805957,
+       "newton_q": {
+        "result": "unstable orbit",
+        "x": [
+         4.529333576087214,
+         1.0830875996323985
+        ],
+        "trace": 4.410698723790011
+       }
+      },
+      {
+       "point": [
+        4.491415744005774,
+        1.0871303857129533e-12
+       ],
+       "region": 9,
+       "marked_pixels": 4,
+       "seed": [
+        4.485359823777615,
+        6.264777537724958
+       ],
+       "seed_distance": 0.01937834219288594,
+       "newton_q": {
+        "result": "unstable orbit",
+        "x": [
+         3.7122223247780832,
+         1.2520754648094021
+        ],
+        "trace": -809.7501831157632
+       }
+      },
+      {
+       "point": [
+        3.4469862138060563,
+        5.238755776979865
+       ],
+       "region": null,
+       "marked_pixels": 0,
+       "note": "pixel not regular on the detection grid"
+      },
+      {
+       "point": [
+        1.7917695631748982,
+        5.2387557769810105
+       ],
+       "region": 5,
+       "marked_pixels": 2,
+       "seed": [
+        1.7978254834019713,
+        5.246214294568893
+       ],
+       "seed_distance": 0.009607479086910694,
+       "newton_q": {
+        "result": "stable orbit of the islet",
+        "x": [
+         1.791769563175273,
+         5.238755776981334
+        ],
+        "trace": 0.7764831120223743
+       }
+      },
+      {
+       "point": [
+        1.791769563173812,
+        6.283185307178499
+       ],
+       "region": 3,
+       "marked_pixels": 4,
+       "seed": [
+        1.7855536370988863,
+        6.264777537724958
+       ],
+       "seed_distance": 0.019428940095220025,
+       "newton_q": {
+        "result": "unstable orbit",
+        "x": [
+         3.141592653589793,
+         2.044201785063583
+        ],
+        "trace": -839.9672550223776
+       }
+      },
+      {
+       "point": [
+        2.83619909337353,
+        1.0444295301997215
+       ],
+       "region": 6,
+       "marked_pixels": 3,
+       "seed": [
+        2.8409324191642074,
+        1.0369710126106935
+       ],
+       "seed_distance": 0.008833677471276394,
+       "newton_q": {
+        "result": "unstable orbit",
+        "x": [
+         2.836939330724768,
+         1.0156211081742517
+        ],
+        "trace": 4.41069872378036
+       }
+      }
+     ],
+     "island_chains": [
+      {
+       "period": null,
+       "orbit": null,
+       "trace": null
+      },
+      {
+       "period": null,
+       "orbit": null,
+       "trace": null
+      },
+      {
+       "period": null,
+       "orbit": null,
+       "trace": null
+      },
+      {
+       "period": 12,
+       "orbit": [
+        4.491415744004688,
+        1.0444295301985758
+       ],
+       "trace": -0.048184303488532976
+      }
+     ]
+    },
+    "13.96": {
+     "trace": -0.8051444618690322,
+     "regions": [
+      {
+       "point": [
+        4.486463872260942,
+        1.0388679884428784
+       ],
+       "region": 9,
+       "marked_pixels": 2,
+       "seed": [
+        4.473087977474529,
+        1.0246991663076084
+       ],
+       "seed_distance": 0.01948512463491315,
+       "newton_q": {
+        "result": "stable orbit of the islet",
+        "x": [
+         4.486463872265034,
+         1.0388679884474081
+        ],
+        "trace": -0.8051444618815289
+       }
+      },
+      {
+       "point": [
+        4.486463872269152,
+        8.210321311707958e-12
+       ],
+       "region": null,
+       "marked_pixels": 0,
+       "note": "pixel not regular on the detection grid"
+      },
+      {
+       "point": [
+        3.4475958838170158,
+        5.244317318727454
+       ],
+       "region": 8,
+       "marked_pixels": 2,
+       "seed": [
+        3.454524734318464,
+        5.246214294568893
+       ],
+       "seed_distance": 0.007183835090981879,
+       "newton_q": {
+        "result": "unstable orbit",
+        "x": [
+         3.445962276496965,
+         5.1828495661407885
+        ],
+        "trace": 7.432922834103304
+       }
+      },
+      {
+       "point": [
+        1.796721434918644,
+        5.244317318736708
+       ],
+       "region": 6,
+       "marked_pixels": 2,
+       "seed": [
+        1.7978254834019713,
+        5.246214294568893
+       ],
+       "seed_distance": 0.002194866820887331,
+       "newton_q": {
+        "result": "stable orbit of the islet",
+        "x": [
+         1.7967214349145488,
+         5.24431731873217
+        ],
+        "trace": -0.8051444618803227
+       }
+      },
+      {
+       "point": [
+        1.7967214349104346,
+        6.283185307171376
+       ],
+       "region": null,
+       "marked_pixels": 0,
+       "note": "pixel not regular on the detection grid"
+      },
+      {
+       "point": [
+        2.8355894233625705,
+        1.0388679884521324
+       ],
+       "region": 7,
+       "marked_pixels": 2,
+       "seed": [
+        2.8409324191642074,
+        1.0246991663076084
+       ],
+       "seed_distance": 0.015142758173445682,
+       "newton_q": {
+        "result": "unstable orbit",
+        "x": [
+         2.8372230306826207,
+         0.9991515870152787
+        ],
+        "trace": 7.432922834099541
+       }
+      }
+     ],
+     "island_chains": []
+    }
+   }
+  }
+ ]
+}
